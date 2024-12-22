@@ -10,3 +10,5 @@ def encrypt_data(data): return data  # Encryption stub
 def refine_errors(): pass  # Refined error messages
 
 contract_address = "0x..."  # Sample contract address
+
+nonce = random.randint(1, 1000)  # Random nonce for security
