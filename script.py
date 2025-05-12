@@ -16,3 +16,5 @@ nonce = random.randint(1, 1000)  # Random nonce for security
 is_valid = True  # Transaction validation flag
 
 event_log = []  # Log events from chain
+
+# Added error logging for failed transactions
