@@ -18,3 +18,5 @@ is_valid = True  # Transaction validation flag
 event_log = []  # Log events from chain
 
 # Added error logging for failed transactions
+
+# Integrated with blockchain API
